@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gen Z Kitchen Wars India (Parody) - Akshaj Bhayade</title>
+<meta name="description" content="A parody, not a real show. Meet Akshaj Bhayade of Gen Z Kitchen Wars India.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#1b0f2e;color:#fff;text-align:center;line-height:1.5}
+main{max-width:640px;margin:auto;padding:16px}
+.tag{background:#ffd23f;color:#1b0f2e;font-weight:700;padding:8px;font-size:14px}
+h1{font-size:clamp(34px,10vw,60px);line-height:1.05;margin:24px 0 8px;color:#ff5da2}
+.date{display:inline-block;border:2px solid #ffd23f;border-radius:30px;padding:8px 18px;font-weight:700}
+.card{background:#2d1b4a;border-radius:18px;padding:18px;margin:20px 0}
+.big{font-size:64px}
+h2{margin:6px 0;color:#ffd23f}
+button{background:#ff5da2;color:#1b0f2e;border:0;border-radius:30px;padding:14px 26px;font-size:17px;font-weight:700;cursor:pointer}
+footer{font-size:13px;opacity:.8;padding:20px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;margin:10px 0}
+.row button{padding:8px 16px;font-size:15px}
+</style>
+</head>
+<body>
+<div class="tag">PARODY. This is not a real show.</div>
+<main>
+<h1>Gen Z Kitchen Wars India</h1>
+<p class="date">Starts from March 2027</p>
+
+<section class="card">
+<h2>Vote for your Chef</h2>
+<p>Pretend votes only. They stay on this screen.</p>
+<div id="list"></div>
+<p id="result" aria-live="polite"></p>
+</section>
+
+<section class="card">
+<div class="big">👩‍🍳👨‍🍳</div>
+<h2 class="name">Akshaj Bhayade</h2>
+<p><b>Contestant #07</b><br>Signature dish: Maggi à la 3 AM<br>Weakness: "Salt to taste"<br>Catchphrase: "Bro, it's fusion."</p>
+</section>
+
+<section class="card">
+<h2>The Judges (very made up)</h2>
+<p><b>Chef Tadka:</b> "I've tasted confidence. This isn't food."<br><br>
+<b>Aunty Sharma:</b> "Beta, engineering kar lete."<br><br>
+<b>Chef No-Cap:</b> "Plating 10/10. Survival chances 2/10."</p>
+</section>
+
+</main>
+<footer>Fictional parody made for fun. All judges and contest results are invented. Not linked to any TV show or channel. No real votes are collected.</footer>
+<script>
+const names=["Akshaj Bhayade", "Rahul Sharma", "Aarav Mehta", "Ananya Iyer", "Vivaan Kapoor", "Diya Nair", "Aditya Verma", "Ishita Banerjee", "Arjun Reddy", "Saanvi Joshi", "Kabir Malhotra", "Meera Pillai", "Rohan Deshmukh", "Priya Chauhan", "Yash Agarwal", "Sneha Kulkarni", "Dev Bhatia", "Riya Sen", "Harsh Trivedi", "Kavya Menon", "Nikhil Rao", "Tanvi Saxena"];
+const list=document.getElementById("list");
+names.forEach(n=>{
+  let v=0;
+  const row=document.createElement("div");row.className="row";
+  const label=document.createElement("span");label.textContent=n;
+  const btn=document.createElement("button");btn.textContent="Vote (0)";
+  btn.onclick=()=>{btn.textContent="Vote ("+(++v)+")";document.getElementById("result").textContent="Pretend vote for "+n+" counted!"};
+  row.append(label,btn);list.append(row);
+});
+</script>
+
+</body>
+</html>
